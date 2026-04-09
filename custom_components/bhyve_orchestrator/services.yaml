@@ -1,0 +1,13 @@
+start_routine:
+  name: Start Routine
+  description: Start a watering routine.
+  fields:
+    routine_id:
+      name: Routine ID
+      description: The ID of the routine to start.
+      required: true
+      example: routine_0
+
+stop_routine:
+  name: Stop Routine
+  description: Stop the currently running routine.
