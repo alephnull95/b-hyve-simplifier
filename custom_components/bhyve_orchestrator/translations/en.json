@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Welcome to B-Hyve Orchestrator",
+        "description": "This wizard will help you unify your B-Hyve zones and create smart watering routines."
+      },
+      "login": {
+        "title": "Log In to B-Hyve",
+        "description": "Enter your B-Hyve account credentials.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "zone_select": {
+        "title": "Select Zones",
+        "description": "Choose which zones you want to manage. {zone_count} zones found."
+      },
+      "routines": {
+        "title": "Create Routines",
+        "description": "Name your watering routines (3–10)."
+      },
+      "summary": {
+        "title": "Setup Complete",
+        "description": "Your B-Hyve Orchestrator is ready. Click Submit to finish."
+      }
+    },
+    "error": {
+      "auth": "Invalid email or password.",
+      "api_error": "Unable to connect to B-Hyve.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "no_api": "API client not initialized.",
+      "zone_fetch_failed": "Unable to fetch zones."
+    }
+  }
+}
