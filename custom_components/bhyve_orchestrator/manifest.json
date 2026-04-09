@@ -1,0 +1,17 @@
+{
+  "domain": "bhyve_orchestrator",
+  "name": "B-Hyve Orchestrator",
+  "version": "0.1.0",
+  "documentation": "https://github.com/alephnull95/b-hyve-simplifier",
+  "issue_tracker": "https://github.com/alephnull95/b-hyve-simplifier/issues",
+  "requirements": [
+    "aiohttp>=3.9.0"
+  ],
+  "codeowners": ["@alephnull95"],
+  "config_flow": true,
+  "iot_class": "cloud_polling",
+  "loggers": ["bhyve_orchestrator"],
+  "dependencies": [],
+  "integration_type": "hub",
+  "platforms": ["switch"]
+}
